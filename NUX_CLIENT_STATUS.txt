@@ -1,0 +1,14 @@
+NUX CLIENT - initial placeholder scaffold
+
+Included:
+- NuxClient page in Settings with four sub-sections: Visual, Gameplay, Other, Info.
+- Visual placeholder controls for the previously requested visual features.
+- Gameplay placeholder controls for Inputs presets Fast, Best, Saiko, Delta, F, Cloud, Nux, plus the requested related options.
+- Other placeholder controls for Focus Mode, auto-reply, voice chat and voice binds.
+- Info page with developer credits.
+- Transparent NUX galaxy N logo asset at nuxclient_assets/nux_badge.png.
+
+IMPORTANT:
+- These are UI placeholders only. Toggles and preset buttons do not implement the underlying gameplay, visual, voice or optimization behavior.
+- The logo asset is included, but the multiplayer client-identification / nameplate badge protocol is NOT implemented yet. A reliable marker needs a compatible identification mechanism; vanilla DDNet servers do not relay arbitrary custom client metadata. Do not claim that other clients can see the badge yet.
+- No Windows EXE is included. This environment lacks the Windows toolchain and required DDNet build dependencies. A full Windows build and runtime test remain necessary.
